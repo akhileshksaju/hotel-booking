@@ -1,0 +1,13 @@
+package com.aks.shareddtos;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class SharedDtOsApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
